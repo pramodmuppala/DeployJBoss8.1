@@ -1,0 +1,25 @@
+namespace: pramodmuppala
+name: deploy_jboss81
+version: 1.0.0
+readme: README.md
+authors:
+  - Pramod Kumar Muppala (https://github.com/pramodmuppala)
+description: Install and configure a JBoss EAP 8.1 standalone server with separate install and instance homes.
+license:
+  - Apache-2.0
+tags:
+  - jboss
+  - eap
+  - java
+  - middleware
+  - deployment
+dependencies: {}
+repository: https://github.com/pramodmuppala/DeployJBoss8.1
+documentation: https://github.com/pramodmuppala/DeployJBoss8.1#readme
+homepage: https://github.com/pramodmuppala/DeployJBoss8.1
+issues: https://github.com/pramodmuppala/DeployJBoss8.1/issues
+build_ignore:
+  - ansible.log
+  - hosts
+  - "*.tar.gz"
+  - .github

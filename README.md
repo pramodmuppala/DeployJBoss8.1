@@ -248,3 +248,29 @@ If startup succeeds but the management port does not come up:
 
 - Keep the JBoss EAP ZIP archive out of Git history unless you explicitly use Git LFS.
 - Add architecture images under `docs/images/` so the README renders correctly on GitHub.
+
+## Install
+
+Clone the repository and run it from the project folder:
+
+```bash
+git clone https://github.com/pramodmuppala/DeployJBoss8.1.git
+cd DeployJBoss8.1
+ansible-playbook -i hosts Deploy.yml
+```
+
+To use the roles from your own playbooks, install them as an Ansible
+collection straight from GitHub:
+
+```bash
+ansible-galaxy collection install git+https://github.com/pramodmuppala/DeployJBoss8.1.git
+```
+
+The roles are then available as `pramodmuppala.deploy_jboss81.<role_name>`.
+
+## Using this project?
+
+If you run this in your own environment, please add yourself to
+[ADOPTERS.md](ADOPTERS.md) with a pull request. Questions and reports of
+how it went are welcome in [Discussions](https://github.com/pramodmuppala/DeployJBoss8.1/discussions)
+or as an [issue](https://github.com/pramodmuppala/DeployJBoss8.1/issues).
